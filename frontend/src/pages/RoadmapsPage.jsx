@@ -12,7 +12,7 @@ import { roadmapService } from "../services/contentService";
 import { useDebounce } from "../hooks/useDebounce";
 import { roadmapsData } from "../data/homeData";
 
-const categories = ["Full Stack", "Data Science", "AI Engineer", "Android", "Java", "Python", "Cloud", "Cyber Security"];
+const categories = ["All Students", "BA", "B.Sc", "B.Com", "BCA", "B.Tech", "BBA", "B.Ed", "LLB", "MBA", "ITI", "Diploma"];
 
 const difficultyColor = {
   Beginner: "bg-emerald-100 text-emerald-700",

@@ -17,7 +17,7 @@ const plans = [
   },
   {
     name: "Pro",
-    price: "₹499",
+    price: "₹199",
     period: "/month",
     description: "For students serious about landing offers.",
     features: [
