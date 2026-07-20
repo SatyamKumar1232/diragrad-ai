@@ -1,57 +1,45 @@
 export const degreeRoadmaps = {
   BA: [
     {
-      id: 1,
       title: "Digital Marketing",
+      difficulty: "Beginner",
       duration: "4 Months",
-      level: "Beginner"
+      skills: ["SEO", "Meta Ads", "Google Ads"],
+      slug: "digital-marketing"
     },
     {
-      id: 2,
       title: "UI/UX Designer",
+      difficulty: "Intermediate",
       duration: "5 Months",
-      level: "Intermediate"
-    },
-    {
-      id: 3,
-      title: "Content Writing",
-      duration: "3 Months",
-      level: "Beginner"
-    },
-    {
-      id: 4,
-      title: "HR Executive",
-      duration: "4 Months",
-      level: "Intermediate"
-    },
-    {
-      id: 5,
-      title: "Government Exams",
-      duration: "12 Months",
-      level: "Advanced"
+      skills: ["Figma", "UX", "Wireframe"],
+      slug: "ui-ux"
     }
   ],
 
-  BSc: [
+  "B.Sc": [
     {
       title: "Software Engineer",
-      duration: "8 Months"
+      difficulty: "Intermediate",
+      duration: "8 Months",
+      skills: ["HTML", "CSS", "React"],
+      slug: "software-engineer"
     },
     {
       title: "AI Engineer",
-      duration: "9 Months"
-    },
+      difficulty: "Advanced",
+      duration: "9 Months",
+      skills: ["Python", "LLMs", "PyTorch"],
+      slug: "ai-engineer"
+    }
+  ],
+
+  "B.Com": [
     {
-      title: "Data Scientist",
-      duration: "8 Months"
-    },
-    {
-      title: "Cyber Security",
-      duration: "7 Months"
-    },
-    {
-      title: "Cloud Engineer",
-      duration: "6 Months"
+      title: "Accountant",
+      difficulty: "Beginner",
+      duration: "4 Months",
+      skills: ["Tally", "GST", "Excel"],
+      slug: "accountant"
     }
   ]
 };

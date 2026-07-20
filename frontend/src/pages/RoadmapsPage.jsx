@@ -11,8 +11,9 @@ import SearchFilterBar from "../components/ui/SearchFilterBar";
 import { roadmapService } from "../services/contentService";
 import { useDebounce } from "../hooks/useDebounce";
 import { roadmapsData } from "../data/homeData";
+import { degreeRoadmaps } from "../data/degreeRoadmaps";
 
-const categories = ["All Students", "BA", "B.Sc", "B.Com", "BCA", "B.Tech", "BBA", "B.Ed", "LLB", "MBA", "ITI", "Diploma"];
+const categories = ["BA", "B.Sc", "B.Com", "BCA", "B.Tech", "BBA", "B.Ed", "LLB", "MBA", "ITI", "Diploma"];
 
 const difficultyColor = {
   Beginner: "bg-emerald-100 text-emerald-700",
@@ -38,7 +39,11 @@ const RoadmapsPage = () => {
       .finally(() => setLoading(false));
   }, [debouncedSearch, category, page]);
 
-  const items = usedFallback ? roadmapsData : data?.data;
+  let items = usedFallback ? roadmapsData : data?.data;
+
+    if (category && category !== "All Students" && degreeRoadmaps[category]) {
+    items = degreeRoadmaps[category];
+  }
 
   return (
     <MainLayout>
